@@ -1,0 +1,14 @@
+services:
+  taka:
+    image: cysecurity/darwis-taka:latest
+    container_name: taka
+    restart: unless-stopped
+    ports:
+      - "${TAKA_PORT:-7331}:7331"
+    environment:
+      TZ: ${TZ:-UTC}
+    volumes:
+      - taka_data:/data
+
+volumes:
+  taka_data:
