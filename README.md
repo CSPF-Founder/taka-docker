@@ -1,6 +1,7 @@
 # DARWIS Taka - Self-Hosted Deployment
 
 [![Docker Hub](https://img.shields.io/docker/v/cysecurity/darwis-taka?label=Docker%20Hub&logo=docker)](https://hub.docker.com/r/cysecurity/darwis-taka)
+[![Docs](https://img.shields.io/badge/docs-cspf--founder.github.io-blue)](https://cspf-founder.github.io/taka-docker/)
 
 DARWIS Taka is a fast, modular web vulnerability scanner built in Rust. It
 combines a rule-based detection engine with optional AI-assisted verification,
@@ -8,6 +9,8 @@ an intelligent crawler, and a web UI for managing scans and reviewing results.
 
 This repository contains the Docker Compose deployment for running Taka in a
 single container on your own infrastructure.
+
+**Full documentation**: <https://cspf-founder.github.io/taka-docker/>
 
 ### Highlights
 
